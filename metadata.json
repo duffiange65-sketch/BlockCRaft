@@ -1,0 +1,6 @@
+{
+  "name": "CraftBloc 3D",
+  "description": "Jeu de construction et d'aventure voxel 3D inspiré de Minecraft avec génération procédurale, biomes, minage, artisanat et modes Survie et Créatif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

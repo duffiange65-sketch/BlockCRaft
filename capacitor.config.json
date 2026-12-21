@@ -1,0 +1,6 @@
+{
+  "appId": "com.gigagamingstore.craftbloc3d",
+  "appName": "CraftBloc 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
